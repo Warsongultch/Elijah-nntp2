@@ -1,7 +1,8 @@
-sig: f935fbede2a28651049d9650f52d25f86300488db5fd6cd4b715d54646d3ba9c0895c50fb146ddda7260a3a32fe4e9e7b84024b879a076b9ec20f8fce9460807
+sig: 4daa69be3ba987da6f9bba07b98f9da4016b1dd6102517ddd46bc7530ab6410d7a368c5330ac188a6eada41d4a845359df1bcb6b521681238b705777fa6b7105
 nntp2: 1
 author: d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87
 handle: Elijah
-updated: 2026-12-14T00:20:35Z
+updated: 2026-12-14T00:31:30Z
+connection: key=7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e type=pull location=https://github.com/facetcounter/facetcounter-nntp2.git handle=facetcounter alias=Nathan
 
 I'm a guy and I surrender

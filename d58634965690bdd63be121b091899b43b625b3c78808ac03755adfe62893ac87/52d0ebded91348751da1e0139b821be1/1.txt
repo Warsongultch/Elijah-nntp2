@@ -1,0 +1,10 @@
+sig: 1d6c9507d6fe8497aa5901de57e4b4888d8587f06df55eece5ab5e017da25b8649793f0760dc95e949325addb736eb062771059d63ce3e7248d4668441696a0c
+nntp2: 1
+author: d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87
+id: 52d0ebded91348751da1e0139b821be1
+version: 1
+created: 2026-12-14T00:33:28Z
+type: text/markdown
+title: Costco Food Court is Dangerous. Beware
+
+Ensure that your eyes are not bigger than your stomach, or hope that you have housemates to share before you overindulge. This is a public service announcement.

@@ -1,0 +1,11 @@
+sig: 6dfbb43d59b265cfc9fe46e7730a946d3444f3cb09d796dcd1a5a7250d0e9da7bfb738741b535987ba5b06733a851e06f24787e4e449aa70905a9357edb9d800
+nntp2: 1
+author: d58634965690bdd63be121b091899b43b625b3c78808ac03755adfe62893ac87
+id: 2fce59187879e437ddfac189ad0e8666
+version: 1
+created: 2026-12-19T20:56:15Z
+type: text/markdown
+title: Large images you say?
+file: 7b9fdfbd8a9fd0697dedba9803a2a33fdd0efa0ff61f51dfed76fcfe08fcab65.png
+
+![](files/7b9fdfbd8a9fd0697dedba9803a2a33fdd0efa0ff61f51dfed76fcfe08fcab65.png)
